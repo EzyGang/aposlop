@@ -1,8 +1,18 @@
 ---
-title: Cyclomatic complexity
+title: Cyclomatic complexity limit in CI
 ---
 
-# Cyclomatic complexity
+# Cyclomatic complexity limit in CI
+
+Run `aposlop ci` to fail a build when a function's cyclomatic complexity is over your limit.
+One run reads Rust, Python, Go, TypeScript and TSX, so a mixed repository needs one tool and one limit:
+
+```bash
+uvx aposlop ci . --complexity-threshold 15
+```
+
+The command exits with code `1` when a function or another function-like block scores above `15`.
+It also fails on duplicate code and on files longer than the file-length limit (300 lines by default).
 
 Aposlop calculates complexity for each block during parsing.
 Reporting configuration does not change cached analysis data.
