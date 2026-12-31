@@ -1,8 +1,8 @@
 ---
-title: Find duplicate code written by AI agents
+title: Find duplicate code, including code AI agents wrote
 ---
 
-# Find duplicate code written by AI agents
+# Find duplicate code, including code AI agents wrote
 
 Coding agents like to write the same logic twice. To list the copies in the current directory, run:
 
