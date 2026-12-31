@@ -1,8 +1,18 @@
 ---
-title: Duplicate types
+title: Find duplicate code, including code AI agents wrote
 ---
 
-# Duplicate types
+# Find duplicate code, including code AI agents wrote
+
+Coding agents like to write the same logic twice. To list the copies in the current directory, run:
+
+```bash
+uvx aposlop .
+```
+
+It reads Go, Rust, Python, TypeScript and TSX. A copy with renamed variables or changed literal values still counts.
+
+## The three types
 
 Aposlop classifies block relations into three mutually exclusive duplicate types.
 It also finds Type-1 and Type-2 relations between statement runs inside larger blocks.
